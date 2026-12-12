@@ -1,0 +1,313 @@
+{
+ "repo": {
+  "url": "https://github.com/saket0x07/Echo-Reachh",
+  "revision": "df6654c9440a767b6099a5d484df5ee3adaf7ac9",
+  "shortRevision": "df6654c",
+  "label": "saket0x07/Echo-Reachh",
+  "href": "https://github.com/saket0x07/Echo-Reachh/tree/df6654c9440a767b6099a5d484df5ee3adaf7ac9"
+ },
+ "nodes": [
+  {
+   "id": "user",
+   "label": "Candidate",
+   "sublabel": "resume + CSV/XLSX leads",
+   "context": "Frontend (Next.js 14) \u203a Ingest & Resume Parse",
+   "kind": "external",
+   "sources": []
+  },
+  {
+   "id": "upload",
+   "label": "Outreach UI",
+   "sublabel": "Next.js 14 dashboard",
+   "context": "Frontend (Next.js 14) \u203a Ingest & Resume Parse",
+   "kind": "frontend",
+   "sources": [
+    {
+     "path": "frontend/src/app/page.tsx",
+     "line": null,
+     "endLine": null,
+     "label": null,
+     "kind": null,
+     "href": "https://github.com/saket0x07/Echo-Reachh/blob/df6654c9440a767b6099a5d484df5ee3adaf7ac9/frontend/src/app/page.tsx"
+    }
+   ]
+  },
+  {
+   "id": "followup_gen",
+   "label": "Follow-Up Scheduler",
+   "sublabel": "auto 7d sweep + reply check",
+   "context": "Frontend (Next.js 14) \u203a Dispatch, Track & Follow-Up",
+   "kind": "backend",
+   "sources": [
+    {
+     "path": "backend/src/workers/index.ts",
+     "line": null,
+     "endLine": null,
+     "label": null,
+     "kind": null,
+     "href": "https://github.com/saket0x07/Echo-Reachh/blob/df6654c9440a767b6099a5d484df5ee3adaf7ac9/backend/src/workers/index.ts"
+    },
+    {
+     "path": "backend/src/services/gmailService.ts",
+     "line": null,
+     "endLine": null,
+     "label": null,
+     "kind": null,
+     "href": "https://github.com/saket0x07/Echo-Reachh/blob/df6654c9440a767b6099a5d484df5ee3adaf7ac9/backend/src/services/gmailService.ts"
+    }
+   ]
+  },
+  {
+   "id": "api_ingest",
+   "label": "Ingest & Publish",
+   "sublabel": "/parse-excel, /generate-async",
+   "context": "Express API & SSE \u203a Ingest & Resume Parse",
+   "kind": "backend",
+   "sources": [
+    {
+     "path": "backend/src/routes/email.ts",
+     "line": null,
+     "endLine": null,
+     "label": null,
+     "kind": null,
+     "href": "https://github.com/saket0x07/Echo-Reachh/blob/df6654c9440a767b6099a5d484df5ee3adaf7ac9/backend/src/routes/email.ts"
+    },
+    {
+     "path": "backend/src/routes/resume.ts",
+     "line": null,
+     "endLine": null,
+     "label": null,
+     "kind": null,
+     "href": "https://github.com/saket0x07/Echo-Reachh/blob/df6654c9440a767b6099a5d484df5ee3adaf7ac9/backend/src/routes/resume.ts"
+    },
+    {
+     "path": "backend/src/config/rabbitmq.ts",
+     "line": null,
+     "endLine": null,
+     "label": null,
+     "kind": null,
+     "href": "https://github.com/saket0x07/Echo-Reachh/blob/df6654c9440a767b6099a5d484df5ee3adaf7ac9/backend/src/config/rabbitmq.ts"
+    }
+   ]
+  },
+  {
+   "id": "sse_update",
+   "label": "Track, SSE & Metrics",
+   "sublabel": "/track, /events & /metrics",
+   "context": "Express API & SSE \u203a Dispatch, Track & Follow-Up",
+   "kind": "backend",
+   "sources": [
+    {
+     "path": "backend/src/services/sseService.ts",
+     "line": null,
+     "endLine": null,
+     "label": null,
+     "kind": null,
+     "href": "https://github.com/saket0x07/Echo-Reachh/blob/df6654c9440a767b6099a5d484df5ee3adaf7ac9/backend/src/services/sseService.ts"
+    },
+    {
+     "path": "backend/src/routes/email.ts",
+     "line": null,
+     "endLine": null,
+     "label": null,
+     "kind": null,
+     "href": "https://github.com/saket0x07/Echo-Reachh/blob/df6654c9440a767b6099a5d484df5ee3adaf7ac9/backend/src/routes/email.ts"
+    }
+   ]
+  },
+  {
+   "id": "job_discovery",
+   "label": "Daily Discovery",
+   "sublabel": "BYOK search + Fit Score + dedup",
+   "context": "RabbitMQ & Workers \u203a Ingest & Resume Parse",
+   "kind": "messagebus",
+   "sources": [
+    {
+     "path": "backend/src/workers/index.ts",
+     "line": null,
+     "endLine": null,
+     "label": null,
+     "kind": null,
+     "href": "https://github.com/saket0x07/Echo-Reachh/blob/df6654c9440a767b6099a5d484df5ee3adaf7ac9/backend/src/workers/index.ts"
+    },
+    {
+     "path": "backend/src/sqlite.ts",
+     "line": null,
+     "endLine": null,
+     "label": null,
+     "kind": null,
+     "href": "https://github.com/saket0x07/Echo-Reachh/blob/df6654c9440a767b6099a5d484df5ee3adaf7ac9/backend/src/sqlite.ts"
+    }
+   ]
+  },
+  {
+   "id": "mq_resume",
+   "label": "resume.extract",
+   "sublabel": "prefetch: 3 (CrewAI / pdf-parse)",
+   "context": "RabbitMQ & Workers \u203a Ingest & Resume Parse",
+   "kind": "messagebus",
+   "sources": [
+    {
+     "path": "backend/src/workers/resumeExtractWorker.ts",
+     "line": null,
+     "endLine": null,
+     "label": null,
+     "kind": null,
+     "href": "https://github.com/saket0x07/Echo-Reachh/blob/df6654c9440a767b6099a5d484df5ee3adaf7ac9/backend/src/workers/resumeExtractWorker.ts"
+    }
+   ]
+  },
+  {
+   "id": "mq_gen",
+   "label": "email.generate",
+   "sublabel": "prefetch: 1 worker",
+   "context": "RabbitMQ & Workers \u203a AI Email Generation",
+   "kind": "messagebus",
+   "sources": [
+    {
+     "path": "backend/src/workers/emailGenerateWorker.ts",
+     "line": null,
+     "endLine": null,
+     "label": null,
+     "kind": null,
+     "href": "https://github.com/saket0x07/Echo-Reachh/blob/df6654c9440a767b6099a5d484df5ee3adaf7ac9/backend/src/workers/emailGenerateWorker.ts"
+    }
+   ]
+  },
+  {
+   "id": "mq_send",
+   "label": "gmail.dispatch",
+   "sublabel": "15-35s jitter + idempotency + DLQ",
+   "context": "RabbitMQ & Workers \u203a Dispatch, Track & Follow-Up",
+   "kind": "messagebus",
+   "sources": [
+    {
+     "path": "backend/src/workers/gmailDispatchWorker.ts",
+     "line": null,
+     "endLine": null,
+     "label": null,
+     "kind": null,
+     "href": "https://github.com/saket0x07/Echo-Reachh/blob/df6654c9440a767b6099a5d484df5ee3adaf7ac9/backend/src/workers/gmailDispatchWorker.ts"
+    }
+   ]
+  },
+  {
+   "id": "llm_cascade",
+   "label": "LLM Fallback",
+   "sublabel": "OpenRouter -> Gemini Flash",
+   "context": "AI Cascade, CrewAI & Gmail \u203a AI Email Generation",
+   "kind": "cloud",
+   "sources": [
+    {
+     "path": "backend/src/services/geminiService.ts",
+     "line": null,
+     "endLine": null,
+     "label": null,
+     "kind": null,
+     "href": "https://github.com/saket0x07/Echo-Reachh/blob/df6654c9440a767b6099a5d484df5ee3adaf7ac9/backend/src/services/geminiService.ts"
+    }
+   ]
+  },
+  {
+   "id": "gmail_send",
+   "label": "Gmail API",
+   "sublabel": "OAuth 2.0 + 1x1 pixel",
+   "context": "AI Cascade, CrewAI & Gmail \u203a Dispatch, Track & Follow-Up",
+   "kind": "cloud",
+   "sources": [
+    {
+     "path": "backend/src/services/gmailService.ts",
+     "line": null,
+     "endLine": null,
+     "label": null,
+     "kind": null,
+     "href": "https://github.com/saket0x07/Echo-Reachh/blob/df6654c9440a767b6099a5d484df5ee3adaf7ac9/backend/src/services/gmailService.ts"
+    }
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "from": "job_discovery",
+   "to": "api_ingest",
+   "label": "approved leads"
+  },
+  {
+   "id": "e1",
+   "from": "user",
+   "to": "upload",
+   "label": ""
+  },
+  {
+   "id": "e2",
+   "from": "upload",
+   "to": "api_ingest",
+   "label": "HTTP 202"
+  },
+  {
+   "id": "e2b",
+   "from": "api_ingest",
+   "to": "mq_resume",
+   "label": "resume job"
+  },
+  {
+   "id": "e3",
+   "from": "mq_resume",
+   "to": "mq_gen",
+   "label": "parsed profile"
+  },
+  {
+   "id": "e4",
+   "from": "mq_gen",
+   "to": "llm_cascade",
+   "label": "generate"
+  },
+  {
+   "id": "e5",
+   "from": "llm_cascade",
+   "to": "mq_send",
+   "label": "enqueue send"
+  },
+  {
+   "id": "e6",
+   "from": "mq_send",
+   "to": "gmail_send",
+   "label": "OAuth send"
+  },
+  {
+   "id": "e7",
+   "from": "gmail_send",
+   "to": "sse_update",
+   "label": "1x1 pixel open"
+  },
+  {
+   "id": "e8",
+   "from": "sse_update",
+   "to": "followup_gen",
+   "label": "no reply (7d)"
+  },
+  {
+   "id": "e9",
+   "from": "followup_gen",
+   "to": "gmail_send",
+   "label": "send follow-up"
+  }
+ ],
+ "cards": [
+  {
+   "title": "Async Worker Pipeline",
+   "items": [
+    "RabbitMQ decouples HTTP 202 ingestion from resume (prefetch: 3) and email (prefetch: 1) workers",
+    "15-35s randomized jitter avoids Gmail spam triggers"
+   ]
+  },
+  {
+   "title": "Tracking & 7-Day Follow-Up",
+   "items": [
+    "1x1 GIF pixel (/track/:id.png) logs opens, device, and IP geolocation",
+    "followUpDays (e.g. 7d) schedules followUpDate; /generate-followup drafts AI follow-ups"
+   ]
+  }
+ ]
+}

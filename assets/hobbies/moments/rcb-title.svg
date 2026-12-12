@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Trophy with confetti">
+  <g fill="none" stroke="#ecebe7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42 34h36v12c0 13-8 22-18 22s-18-9-18-22z"/>
+    <path d="M42 38c-9 0-12 12 1 16"/>
+    <path d="M78 38c9 0 12 12-1 16"/>
+    <path d="M56 68v9M64 68v9"/>
+    <path d="M48 77h24M51 84h18"/>
+    <path d="M60 46l1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5z" fill="#f2c14e" stroke="#f2c14e"/>
+  </g>
+  <g fill="none" stroke="#f2c14e" stroke-width="2.2" stroke-linecap="round">
+    <path d="M30 24l4 6M90 24l-4 6M24 50h7M89 50h7"/>
+    <path d="M36 16l2 5M84 16l-2 5"/>
+  </g>
+  <g fill="#ecebe7">
+    <circle cx="30" cy="70" r="1.8"/><circle cx="92" cy="70" r="1.8"/>
+    <circle cx="52" cy="22" r="1.5"/><circle cx="70" cy="20" r="1.5"/>
+  </g>
+</svg>

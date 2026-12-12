@@ -1,0 +1,19 @@
+{
+  "browser": { "mode": "launch", "executable_path": "/usr/bin/google-chrome" },
+  "start_url": { "url": "http://127.0.0.1:5173/" },
+  "environment": { "viewport": { "width": 1440, "height": 900, "device_scale_factor": 1 }, "reduced_motion": "no-preference" },
+  "actions": [
+    { "step_id": "settle", "action": "wait_for_timeout", "duration_ms": 3000 },
+    { "step_id": "open-menu", "action": "click", "locator": { "kind": "css", "selector": ".mgn-bar-btn" }, "timeout_ms": 10000 },
+    { "step_id": "wait-menu", "action": "wait_for_timeout", "duration_ms": 900 },
+    { "step_id": "go-kg", "action": "click", "locator": { "kind": "css", "selector": ".mgn-index li:nth-child(7) button" }, "timeout_ms": 10000 },
+    { "step_id": "wait-kg", "action": "wait_for_timeout", "duration_ms": 3200 },
+    { "step_id": "pick-node", "action": "click", "locator": { "kind": "css", "selector": ".mgn-case-wrap[data-sheet=\"case-1\"] [data-node-id=\"hybrid_rag\"]" }, "timeout_ms": 10000 },
+    { "step_id": "wait-node", "action": "wait_for_timeout", "duration_ms": 600 },
+    { "step_id": "expand", "action": "click", "locator": { "kind": "css", "selector": ".mgn-case-wrap[data-sheet=\"case-1\"] [data-flow-expand]" }, "timeout_ms": 10000 },
+    { "step_id": "wait-expand", "action": "wait_for_timeout", "duration_ms": 900 },
+    { "step_id": "jump-node", "action": "click", "locator": { "kind": "css", "selector": ".mgn-case-wrap[data-sheet=\"case-1\"] [data-flow-jump=\"llm_synth\"]" }, "timeout_ms": 10000 },
+    { "step_id": "wait-jump", "action": "wait_for_timeout", "duration_ms": 800 }
+  ],
+  "capture": { "at_end": ["dom", "accessibility", "screenshot", "url"], "after_each_step": ["screenshot"], "events": ["network", "console", "page-errors"] }
+}

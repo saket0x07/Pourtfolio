@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750">
+<rect width="600" height="750" fill="#ecebe7"/>
+<rect x="26" y="26" width="548" height="698" fill="none" stroke="#7d84ef" stroke-width="3" stroke-dasharray="10 8"/>
+<circle cx="300" cy="320" r="150" fill="none" stroke="#242426" stroke-width="3"/>
+<text x="300" y="368" text-anchor="middle" font-family="Georgia,serif" font-size="150" fill="#242426">SG</text>
+<text x="300" y="560" text-anchor="middle" font-family="cursive" font-size="34" fill="#7d84ef">your photo here</text>
+<text x="300" y="610" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#55534e">Saket Gupta</text>
+</svg>

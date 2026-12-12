@@ -1,0 +1,222 @@
+{
+  "browser": {
+    "mode": "launch",
+    "executable_path": "/usr/bin/google-chrome"
+  },
+  "start_url": {
+    "url": "https://www.prabhalmachahary.in/"
+  },
+  "environment": {
+    "viewport": {
+      "width": 1440,
+      "height": 900,
+      "device_scale_factor": 1
+    },
+    "reduced_motion": "no-preference"
+  },
+  "actions": [
+    {
+      "step_id": "settle",
+      "action": "wait_for_timeout",
+      "duration_ms": 5000
+    },
+    {
+      "step_id": "open-menu",
+      "action": "click",
+      "locator": {
+        "kind": "css",
+        "selector": ".mgn-bar-btn"
+      },
+      "timeout_ms": 10000
+    },
+    {
+      "step_id": "wait-menu",
+      "action": "wait_for_timeout",
+      "duration_ms": 1000
+    },
+    {
+      "step_id": "go-agent",
+      "action": "click",
+      "locator": {
+        "kind": "css",
+        "selector": ".mgn-index li:nth-child(6) button"
+      },
+      "timeout_ms": 10000
+    },
+    {
+      "step_id": "wait-agent",
+      "action": "wait_for_timeout",
+      "duration_ms": 2000
+    },
+    {
+      "step_id": "up0",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "body"
+      },
+      "key": "ArrowUp",
+      "timeout_ms": 5000
+    },
+    {
+      "step_id": "up1",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "body"
+      },
+      "key": "ArrowUp",
+      "timeout_ms": 5000
+    },
+    {
+      "step_id": "up2",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "body"
+      },
+      "key": "ArrowUp",
+      "timeout_ms": 5000
+    },
+    {
+      "step_id": "up3",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "body"
+      },
+      "key": "ArrowUp",
+      "timeout_ms": 5000
+    },
+    {
+      "step_id": "up4",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "body"
+      },
+      "key": "ArrowUp",
+      "timeout_ms": 5000
+    },
+    {
+      "step_id": "up5",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "body"
+      },
+      "key": "ArrowUp",
+      "timeout_ms": 5000
+    },
+    {
+      "step_id": "up6",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "body"
+      },
+      "key": "ArrowUp",
+      "timeout_ms": 5000
+    },
+    {
+      "step_id": "up7",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "body"
+      },
+      "key": "ArrowUp",
+      "timeout_ms": 5000
+    },
+    {
+      "step_id": "up8",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "body"
+      },
+      "key": "ArrowUp",
+      "timeout_ms": 5000
+    },
+    {
+      "step_id": "up9",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "body"
+      },
+      "key": "ArrowUp",
+      "timeout_ms": 5000
+    },
+    {
+      "step_id": "up10",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "body"
+      },
+      "key": "ArrowUp",
+      "timeout_ms": 5000
+    },
+    {
+      "step_id": "up11",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "body"
+      },
+      "key": "ArrowUp",
+      "timeout_ms": 5000
+    },
+    {
+      "step_id": "up12",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "body"
+      },
+      "key": "ArrowUp",
+      "timeout_ms": 5000
+    },
+    {
+      "step_id": "up13",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "body"
+      },
+      "key": "ArrowUp",
+      "timeout_ms": 5000
+    },
+    {
+      "step_id": "up14",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "body"
+      },
+      "key": "ArrowUp",
+      "timeout_ms": 5000
+    },
+    {
+      "step_id": "wait-mid",
+      "action": "wait_for_timeout",
+      "duration_ms": 1800
+    }
+  ],
+  "capture": {
+    "at_end": [
+      "dom",
+      "screenshot",
+      "url"
+    ],
+    "after_each_step": [
+      "screenshot"
+    ],
+    "events": [
+      "network",
+      "console",
+      "page-errors"
+    ]
+  }
+}

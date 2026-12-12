@@ -1,0 +1,183 @@
+{
+ "repo": {},
+ "nodes": [
+  {
+   "id": "user_req",
+   "label": "User / API",
+   "sublabel": "POST /qa/ask",
+   "context": "User & API Surface \u203a Ingest & Cache",
+   "kind": "external",
+   "sources": []
+  },
+  {
+   "id": "ingest_api",
+   "label": "Ingest PDF",
+   "sublabel": "POST /documents",
+   "context": "User & API Surface \u203a Ingest & Cache",
+   "kind": "frontend",
+   "sources": []
+  },
+  {
+   "id": "final_resp",
+   "label": "QA + Traces",
+   "sublabel": "SSE + traces.jsonl",
+   "context": "User & API Surface \u203a Synthesize & Verify",
+   "kind": "frontend",
+   "sources": []
+  },
+  {
+   "id": "cache_check",
+   "label": "QueryCache",
+   "sublabel": "TTL + LRU (0 tokens)",
+   "context": "Quota & Cache Control \u203a QueryCache + QuotaManager (L0-L5) \u203a Ingest & Cache",
+   "kind": "backend",
+   "sources": []
+  },
+  {
+   "id": "quota_gate",
+   "label": "QuotaManager",
+   "sublabel": "RPM/TPM + L0-L5",
+   "context": "Quota & Cache Control \u203a QueryCache + QuotaManager (L0-L5) \u203a Quota & Retrieval",
+   "kind": "security",
+   "sources": []
+  },
+  {
+   "id": "metrics_ep",
+   "label": "GET /metrics",
+   "sublabel": "quota + cache stats",
+   "context": "Quota & Cache Control \u203a Synthesize & Verify",
+   "kind": "backend",
+   "sources": []
+  },
+  {
+   "id": "faiss_db",
+   "label": "FAISS Index",
+   "sublabel": "BAAI/bge-m3 vectors",
+   "context": "Hybrid Storage \u203a FAISS + Neo4j + SQLite \u203a Quota & Retrieval",
+   "kind": "database",
+   "sources": []
+  },
+  {
+   "id": "neo4j_db",
+   "label": "Neo4j Graph",
+   "sublabel": "entities + relations",
+   "context": "Hybrid Storage \u203a FAISS + Neo4j + SQLite \u203a Quota & Retrieval",
+   "kind": "database",
+   "sources": []
+  },
+  {
+   "id": "hybrid_rag",
+   "label": "Hybrid + RRF",
+   "sublabel": "FAISS + BM25 + Cypher",
+   "context": "Retrieval & Synthesis \u203a Hybrid RAG + L4 Fallback \u203a Quota & Retrieval",
+   "kind": "backend",
+   "sources": []
+  },
+  {
+   "id": "llm_synth",
+   "label": "LLM + SSE Stream",
+   "sublabel": "OpenRouter + Verify",
+   "context": "Retrieval & Synthesis \u203a Hybrid RAG + L4 Fallback \u203a Synthesize & Verify",
+   "kind": "cloud",
+   "sources": []
+  },
+  {
+   "id": "l4_fallback",
+   "label": "L4 Extractive",
+   "sublabel": "0-token fallback",
+   "context": "Retrieval & Synthesis \u203a Hybrid RAG + L4 Fallback \u203a Synthesize & Verify",
+   "kind": "messagebus",
+   "sources": []
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "from": "user_req",
+   "to": "cache_check",
+   "label": "query"
+  },
+  {
+   "id": "e10",
+   "from": "llm_synth",
+   "to": "final_resp",
+   "label": "reconcile"
+  },
+  {
+   "id": "e11",
+   "from": "l4_fallback",
+   "to": "final_resp",
+   "label": ""
+  },
+  {
+   "id": "e12",
+   "from": "quota_gate",
+   "to": "metrics_ep",
+   "label": "stats"
+  },
+  {
+   "id": "e2",
+   "from": "ingest_api",
+   "to": "cache_check",
+   "label": ""
+  },
+  {
+   "id": "e3",
+   "from": "ingest_api",
+   "to": "faiss_db",
+   "label": "chunks"
+  },
+  {
+   "id": "e4",
+   "from": "cache_check",
+   "to": "quota_gate",
+   "label": "miss"
+  },
+  {
+   "id": "e5",
+   "from": "quota_gate",
+   "to": "hybrid_rag",
+   "label": "reserve"
+  },
+  {
+   "id": "e6",
+   "from": "faiss_db",
+   "to": "hybrid_rag",
+   "label": ""
+  },
+  {
+   "id": "e7",
+   "from": "neo4j_db",
+   "to": "hybrid_rag",
+   "label": ""
+  },
+  {
+   "id": "e8",
+   "from": "hybrid_rag",
+   "to": "llm_synth",
+   "label": "L0-L3"
+  },
+  {
+   "id": "e9",
+   "from": "hybrid_rag",
+   "to": "l4_fallback",
+   "label": "L4"
+  }
+ ],
+ "cards": [
+  {
+   "title": "Quota & Cache Control",
+   "items": [
+    "QueryCache serves repeated queries with 0 LLM tokens",
+    "QuotaManager reserves RPM/TPM and degrades L0 -> L4"
+   ]
+  },
+  {
+   "title": "Resilient Synthesis",
+   "items": [
+    "CircuitBreaker trips on upstream errors to L4 Extractive Mode",
+    "GET /metrics exposes live tier, utilization, and cache hit rate"
+   ]
+  }
+ ]
+}

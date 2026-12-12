@@ -1,0 +1,141 @@
+- document:
+  - button "Curriculum Vitae"
+  - text: Prabhal Machahary cover
+  - heading "Portfolio — Prabhal Machahary, Applied AI Engineer" [level=1]: Prabhal Machahary
+  - text: Applied AI Engineer Northeast India
+  - img "Prabhal Machahary"
+  - text: curious research-driven sociable fast learner problem-solver team work
+  - heading "Hello." [level=2]
+  - paragraph: Hi :) I am an Applied AI Engineer. I have worked on building RAG applications, fine-tuning models, and building and deploying agentic workflows . My skills include Python programming, SQL, Machine Learning, Deep Learning, Agentic AI, Git, VS Code and Microsoft Azure. Frameworks I have worked with include scikit-learn, PyTorch, LangChain, LangGraph and FastAPI. I have also worked on a drug repurposing project which involved performing Molecular Docking and MD simulation using BIOVIA Discovery Studio.
+  - heading "Education" [level=2]
+  - list
+  - 'img "QR code for my CV: https://www.prabhalmachahary.in/prabhal-machahary-cv.pdf"':
+    - text: scan me
+    - 'img "QR code: https://www.prabhalmachahary.in/prabhal-machahary-cv.pdf"'
+  - text: my curriculum vitae click me
+  - link "View resume":
+    - /url: /prabhal-machahary-cv.pdf
+  - heading "Languages" [level=3]
+  - text: Bodo native
+  - 'img "Bodo: 100%"'
+  - text: Assamese native
+  - 'img "Assamese: 100%"'
+  - text: Hindi B2
+  - 'img "Hindi: 72%"'
+  - text: English C1
+  - 'img "English: 86%"'
+  - text: Japanese still learning :P
+  - heading "Experience." [level=2]
+  - text: genes → reports → AI
+  - list
+  - heading "Skills" [level=2]
+  - button "Python"
+  - button "Claude Code"
+  - button "Git"
+  - button "FastAPI"
+  - button "LangChain"
+  - button "Microsoft Azure"
+  - button "Chroma"
+  - button "Machine Learning"
+  - button "Codex"
+  - button "GitHub"
+  - button "MySQL"
+  - button "Deep Learning"
+  - button "VS Code"
+  - button "LangGraph"
+  - button "Streamlit"
+  - text: I'm always studying my tools papers behind my work there's plenty more in my toolkit
+  - heading "Projects." [level=2]
+  - text: 01 — Fine-tuning · LLM, 2026
+  - heading "Clinical Simplifier" [level=2]
+  - paragraph: Clinical notes are written for clinicians, not patients. I fine-tuned Mistral-7B with QLoRA on PubMed RCT sentences so it rewrites them in plain language , then served it 4-bit quantized on Modal behind a Streamlit app.
+  - text: "my challenge: Bring clinical text down to a middle-school reading level without changing what it means. 0.0 average reading grade, down from 15.6 0% higher ROUGE-1 than the base model 0% higher ROUGE-L than the base model"
+  - link "code":
+    - /url: https://github.com/prabhal-machahary/clinical-simplification-mistral
+  - link "model":
+    - /url: https://huggingface.co/prabhal/mistral-clinical-simplifier
+  - text: clinical-simplification-mistral.streamlit.app Clinical text Paste clinical or medical text here… Simplify Patient-friendly Reading grade (Flesch–Kincaid) ↓ 16.0 grades before 23.8 23.8 easy patient target ≈ 6–8 specialist replay of a real run
+  - button "↺ replay"
+  - text: 02 — Retrieval · RAG, 2026
+  - heading "Hybrid RAG" [level=2]
+  - paragraph: Biomedical PDFs are full of identifiers like rs113488022 or CYP2C19∗2 that embeddings barely understand. I combined dense and BM25 search with multi-query, Reciprocal Rank Fusion and CrossEncoder reranking, so exact IDs are found and every answer stays grounded in its source .
+  - text: "my challenge: Find exact gene and variant IDs that a pure embedding search misses. 0.00 context precision, up from 0.60 (dense only) 0.00 answer relevancy, up from 0.57 0 of 4 questions dense couldn't answer, now answered"
+  - link "live demo":
+    - /url: https://biomedicalrag.streamlit.app/
+  - link "code":
+    - /url: https://github.com/prabhal-machahary/hybrid-rag
+  - text: biomedicalrag.streamlit.app
+  - complementary: Documents PDF braf_variant.pdf PDF brca1_variant.pdf PDF cftr_variant.pdf PDF egfr_variant.pdf PDF apoe_haplotype.pdf +5 more
+  - button "Hybrid" [disabled]
+  - button "Dense only" [disabled]
+  - text: Ask about your documents… Ask replay of a real run
+  - button "↺ replay"
+  - text: switch to Dense only to see the miss 03 — Agentic AI · LangGraph, 2026
+  - heading "Repurpose Agent" [level=2]
+  - paragraph: A research agent that asks whether an existing drug is worth studying for another disease. LangGraph runs Open Targets and PubMed research in parallel, scores the evidence, refines its own PubMed query when the evidence is thin and checks every claim in the report against its sources.
+  - text: "my challenge: Know when the evidence is not enough, and say so. 0 research branches running in parallel 0 nodes in the LangGraph workflow 0 PubMed searches at most, then it stops"
+  - link "live demo":
+    - /url: https://repurposeagent.streamlit.app/
+  - link "code":
+    - /url: https://github.com/prabhal-machahary/RepurposeAgent
+  - text: repurposeagent.streamlit.app Research question Run research
+  - list:
+    - listitem: analyze question
+    - listitem: plan research
+    - listitem: Open Targets · drug Open Targets · disease PubMed
+    - listitem: evidence pool
+    - listitem:
+      - text: evidence thin → refine PubMed query
+      - emphasis: 0 / 2
+    - listitem: rank evidence
+    - listitem: write report
+    - listitem: check citations
+  - text: 0.40 evidence score 3 PubMed searches 11 evidence items Not yet sufficient? replay of a real run
+  - button "↺ replay"
+  - text: the things that never fit on a CV
+  - heading "Fun Facts" [level=2]
+  - button "I play guitar — badly, but with feeling (draw again)": I play guitar — badly, but with feeling
+  - button "Football is my first love — on the pitch or on the screen (draw again)": Football is my first love — on the pitch or on the screen
+  - button "Travelled across 7 states in India (draw again)": Travelled across 7 states in India
+  - button "Coffee to start the day, tea to end it (draw again)": Coffee to start the day, tea to end it
+  - button "Dogs are my favourite people (draw again)": Dogs are my favourite people
+  - button "Spotify is always on — there's a song for every mood (draw again)": Spotify is always on — there's a song for every mood
+  - heading "Hobbies." [level=2]
+  - text: when I'm not building things
+  - 'img "Football: On the pitch or on the screen."':
+    - img "Football — cover screen": 9:41 Football On the pitch or on the screen. Kick off
+  - text: 1. Football
+  - 'img "Guitar: Badly, but with feeling."':
+    - img "Guitar — cover screen": 9:41 Guitar Badly, but with feeling. Play
+  - text: 2. Guitar
+  - 'img "Motorsport: MotoGP and F1 race weekends."':
+    - img "Motorsport — cover screen": 9:41 Motorsport MotoGP and F1 race weekends. Lights out
+  - text: 3. Motorsport
+  - 'img "Travel: 7 states of India, and counting."':
+    - img "Travel — cover screen":
+      - img "Taj Mahal Palace hotel, Mumbai"
+      - img "A green park in Mumbai"
+      - img "BMC headquarters building, Mumbai"
+      - text: 9:41 Travel 7 states of India, and counting. Where next?
+  - text: 4. Travel
+  - 'img "Music: Spotify is always on."':
+    - img "Music — cover screen":
+      - 'img "Music: Spotify is always on."'
+      - text: 9:41
+  - text: 5. Music
+  - img "Prabhal Machahary"
+  - heading "Thank you" [level=2]
+  - text: "Get in touch:"
+  - button "Copy prabhal.machahary@outlook.com": prabhal.machahary@outlook.com
+  - link "LinkedIn":
+    - /url: https://www.linkedin.com/in/prabhal-machahary-2b41a6347/
+  - link "GitHub":
+    - /url: https://github.com/prabhal-machahary
+  - link "X":
+    - /url: https://x.com/prabhalmac
+  - paragraph: "Long ago, though not so very long, a boy from the green hills of Northeast India spent his days listening to the quiet language of living things: genes, proteins and the small machinery of cells."
+  - paragraph: One evening he wandered down an unfamiliar path and found machines that could learn. He stayed. He taught himself to ask them good questions, to check their answers against the old books, and to build them small homes where others could come and use them.
+  - paragraph: He is still walking that path, with a guitar on his back and a cup of tea in his hand. If your road runs the same way, he would be glad of the company.
+  - text: Prabhal Machahary Portfolio Curriculum Vitae Prabhal Machahary
+  - button "back to top"
+  - alert

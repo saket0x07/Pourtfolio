@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Trophy with a yellow ribbon">
+  <g fill="none" stroke="#ecebe7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 30h32v11c0 12-7 20-16 20s-16-8-16-20z"/>
+    <path d="M44 34c-8 0-10 11 1 14M76 34c8 0 10 11-1 14"/>
+    <path d="M56 61v9M64 61v9"/>
+    <path d="M48 70h24M52 77h16"/>
+    <path d="M44 44h32" stroke="#f6d44b" stroke-width="3.2"/>
+  </g>
+  <path d="M76 18l9 9-9 9" fill="none" stroke="#f6d44b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="60" y="74" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" font-weight="700" fill="#f6d44b">2023</text>
+  <g fill="#f6d44b">
+    <circle cx="30" cy="60" r="1.8"/><circle cx="92" cy="62" r="1.8"/><circle cx="34" cy="24" r="1.5"/><circle cx="58" cy="16" r="1.5"/>
+  </g>
+</svg>

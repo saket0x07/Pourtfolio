@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Two jerseys, numbers 18 and 45">
+  <g fill="none" stroke="#ecebe7" stroke-width="2.4" stroke-linejoin="round">
+    <path d="M18 38l12-6h14l12 6-6 13-6-3v35H24V48l-6 3z"/>
+    <path d="M42 38c2 3 8 3 10 0"/>
+    <path d="M64 38l12-6h14l12 6-6 13-6-3v35H70V48l-6 3z"/>
+    <path d="M88 38c2 3 8 3 10 0"/>
+  </g>
+  <text x="37" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#ecebe7">18</text>
+  <text x="83" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#ecebe7">45</text>
+  <path d="M60 16l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#7fd4ff"/>
+</svg>

@@ -1,0 +1,19 @@
+{
+  "browser": { "mode": "launch", "executable_path": "/usr/bin/google-chrome" },
+  "start_url": { "url": "http://127.0.0.1:5173/" },
+  "environment": { "viewport": { "width": 1440, "height": 900, "device_scale_factor": 1 }, "reduced_motion": "no-preference" },
+  "actions": [
+    { "step_id": "settle", "action": "wait_for_timeout", "duration_ms": 3000 },
+    { "step_id": "open-menu", "action": "click", "locator": { "kind": "css", "selector": ".mgn-bar-btn" }, "timeout_ms": 10000 },
+    { "step_id": "wait-menu", "action": "wait_for_timeout", "duration_ms": 900 },
+    { "step_id": "go-agent", "action": "click", "locator": { "kind": "css", "selector": ".mgn-index li:nth-child(6) button" }, "timeout_ms": 10000 },
+    { "step_id": "wait-agent", "action": "wait_for_timeout", "duration_ms": 3000 },
+    { "step_id": "pick-node", "action": "click", "locator": { "kind": "css", "selector": "[data-node-id=\"suite_loader\"]" }, "timeout_ms": 10000 },
+    { "step_id": "wait-node", "action": "wait_for_timeout", "duration_ms": 600 },
+    { "step_id": "start-tour", "action": "click", "locator": { "kind": "css", "selector": "[data-flow-tour]" }, "timeout_ms": 10000 },
+    { "step_id": "wait-tour", "action": "wait_for_timeout", "duration_ms": 2400 },
+    { "step_id": "zoom-in", "action": "click", "locator": { "kind": "css", "selector": "[data-flow-zoom=\"in\"]" }, "timeout_ms": 10000 },
+    { "step_id": "wait-zoom", "action": "wait_for_timeout", "duration_ms": 600 }
+  ],
+  "capture": { "at_end": ["dom", "accessibility", "screenshot", "url"], "after_each_step": ["screenshot"], "events": ["network", "console", "page-errors"] }
+}

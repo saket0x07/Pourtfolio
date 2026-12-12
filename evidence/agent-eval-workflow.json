@@ -1,0 +1,408 @@
+{
+ "repo": {
+  "url": "https://github.com/saket0x07/agent-eval-harness",
+  "revision": "bc528ae030b497e4b55446da4846e7f94d26b085",
+  "shortRevision": "bc528ae",
+  "label": "saket0x07/agent-eval-harness",
+  "href": "https://github.com/saket0x07/agent-eval-harness/tree/bc528ae030b497e4b55446da4846e7f94d26b085"
+ },
+ "nodes": [
+  {
+   "id": "suite_files",
+   "label": "Task Suites",
+   "sublabel": "data/suites/*.yaml",
+   "context": "Entrypoints & Observability \u203a Load & Dispatch",
+   "kind": "database",
+   "sources": [
+    {
+     "path": "data/suites",
+     "line": null,
+     "endLine": null,
+     "label": "Benchmark YAML suites",
+     "kind": "directory",
+     "href": "https://github.com/saket0x07/agent-eval-harness/tree/bc528ae030b497e4b55446da4846e7f94d26b085/data/suites"
+    },
+    {
+     "path": "src/loader/suite_loader.py",
+     "line": 8,
+     "endLine": 51,
+     "label": "load_task_file",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/src/loader/suite_loader.py#L8-L51"
+    }
+   ]
+  },
+  {
+   "id": "dashboards",
+   "label": "Reports & Trace UI",
+   "sublabel": "view_traces.py & Streamlit",
+   "context": "Entrypoints & Observability \u203a Grade & Persist",
+   "kind": "frontend",
+   "sources": [
+    {
+     "path": "scripts/view_traces.py",
+     "line": 19,
+     "endLine": 100,
+     "label": "Trace span CLI viewer",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/scripts/view_traces.py#L19-L100"
+    },
+    {
+     "path": "streamlit_app.py",
+     "line": 187,
+     "endLine": 260,
+     "label": "Dashboard & 7 views",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/streamlit_app.py#L187-L260"
+    }
+   ]
+  },
+  {
+   "id": "agent_sut",
+   "label": "Agent Under Test",
+   "sublabel": "REST API or local Python graph",
+   "context": "Agents Under Test \u203a Execute & Trace",
+   "kind": "external",
+   "sources": [
+    {
+     "path": "src/adapters/blog_writer_api.py",
+     "line": 36,
+     "endLine": 68,
+     "label": "BlogWriterAPIAdapter",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/src/adapters/blog_writer_api.py#L36-L68"
+    },
+    {
+     "path": "src/adapters/agentic_hiring_adapter.py",
+     "line": 35,
+     "endLine": 50,
+     "label": "AgenticHiringAdapter",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/src/adapters/agentic_hiring_adapter.py#L35-L50"
+    },
+    {
+     "path": "src/adapters/drs_adapter.py",
+     "line": 13,
+     "endLine": 38,
+     "label": "DRSAdapter",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/src/adapters/drs_adapter.py#L13-L38"
+    }
+   ]
+  },
+  {
+   "id": "cli_ui",
+   "label": "CLI & Streamlit UI",
+   "sublabel": "run / interactive / runner tab",
+   "context": "Evaluation Harness Core \u203a Load & Dispatch",
+   "kind": "frontend",
+   "sources": [
+    {
+     "path": "main.py",
+     "line": 24,
+     "endLine": 92,
+     "label": "CLI run command",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/main.py#L24-L92"
+    },
+    {
+     "path": "main.py",
+     "line": 94,
+     "endLine": 293,
+     "label": "CLI interactive command",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/main.py#L94-L293"
+    },
+    {
+     "path": "streamlit_app.py",
+     "line": 719,
+     "endLine": 725,
+     "label": "Streamlit execute_suite",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/streamlit_app.py#L719-L725"
+    }
+   ]
+  },
+  {
+   "id": "suite_loader",
+   "label": "Suite Loader",
+   "sublabel": "TaskSpec validation + save_task",
+   "context": "Evaluation Harness Core \u203a Suite Execution Loop \u203a Load & Dispatch",
+   "kind": "backend",
+   "sources": [
+    {
+     "path": "src/loader/suite_loader.py",
+     "line": 53,
+     "endLine": 88,
+     "label": "load_task_suite",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/src/loader/suite_loader.py#L53-L88"
+    },
+    {
+     "path": "src/core/schemas.py",
+     "line": 21,
+     "endLine": 29,
+     "label": "TaskSpec schema",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/src/core/schemas.py#L21-L29"
+    }
+   ]
+  },
+  {
+   "id": "runner",
+   "label": "Suite Runner",
+   "sublabel": "ADAPTER_REGISTRY dispatch",
+   "context": "Evaluation Harness Core \u203a Suite Execution Loop \u203a Load & Dispatch",
+   "kind": "backend",
+   "sources": [
+    {
+     "path": "src/runner.py",
+     "line": 40,
+     "endLine": 48,
+     "label": "ADAPTER_REGISTRY",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/src/runner.py#L40-L48"
+    },
+    {
+     "path": "src/runner.py",
+     "line": 50,
+     "endLine": 118,
+     "label": "execute_suite",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/src/runner.py#L50-L118"
+    }
+   ]
+  },
+  {
+   "id": "adapter",
+   "label": "Adapter & Tracer",
+   "sublabel": "TraceCollector + trace_span",
+   "context": "Evaluation Harness Core \u203a Suite Execution Loop \u203a Execute & Trace",
+   "kind": "messagebus",
+   "sources": [
+    {
+     "path": "src/adapters/base.py",
+     "line": 5,
+     "endLine": 20,
+     "label": "AgentAdapter protocol",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/src/adapters/base.py#L5-L20"
+    },
+    {
+     "path": "src/tracing/tracer.py",
+     "line": 19,
+     "endLine": 130,
+     "label": "TraceCollector & trace_span",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/src/tracing/tracer.py#L19-L130"
+    },
+    {
+     "path": "src/core/schemas.py",
+     "line": 31,
+     "endLine": 37,
+     "label": "AgentResult schema",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/src/core/schemas.py#L31-L37"
+    }
+   ]
+  },
+  {
+   "id": "sqlite_db",
+   "label": "SQLite Storage",
+   "sublabel": "data/harness.db",
+   "context": "Evaluation Harness Core \u203a Grade & Persist",
+   "kind": "database",
+   "sources": [
+    {
+     "path": "src/storage/db.py",
+     "line": 16,
+     "endLine": 96,
+     "label": "SQLite schema init_db",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/src/storage/db.py#L16-L96"
+    },
+    {
+     "path": "src/storage/db.py",
+     "line": 119,
+     "endLine": 166,
+     "label": "Save runs, traces, grading",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/src/storage/db.py#L119-L166"
+    },
+    {
+     "path": "src/runner.py",
+     "line": 134,
+     "endLine": 198,
+     "label": "Persist suite outputs",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/src/runner.py#L134-L198"
+    }
+   ]
+  },
+  {
+   "id": "crash_fallback",
+   "label": "Adapter Error Catch",
+   "sublabel": "synthetic error AgentResult",
+   "context": "Grading & Failure Auditing \u203a Load & Dispatch",
+   "kind": "security",
+   "sources": [
+    {
+     "path": "src/runner.py",
+     "line": 118,
+     "endLine": 128,
+     "label": "Exception fallback",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/src/runner.py#L118-L128"
+    }
+   ]
+  },
+  {
+   "id": "grader_det",
+   "label": "Deterministic + Audit",
+   "sublabel": "keywords, sections, loop/term",
+   "context": "Grading & Failure Auditing \u203a Two-Tier Grading & Audit \u203a Grade & Persist",
+   "kind": "security",
+   "sources": [
+    {
+     "path": "src/grading/grader.py",
+     "line": 12,
+     "endLine": 87,
+     "label": "Checks & trajectory audit",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/src/grading/grader.py#L12-L87"
+    },
+    {
+     "path": "src/grading/grader.py",
+     "line": 92,
+     "endLine": 110,
+     "label": "Pass/fail & GradingResult",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/src/grading/grader.py#L92-L110"
+    }
+   ]
+  },
+  {
+   "id": "llm_judge",
+   "label": "LLM-as-a-Judge",
+   "sublabel": "OpenRouter -> Gemini -> Mock",
+   "context": "Grading & Failure Auditing \u203a Grade & Persist",
+   "kind": "cloud",
+   "sources": [
+    {
+     "path": "src/grading/grader.py",
+     "line": 88,
+     "endLine": 90,
+     "label": "llm_judge strategy gate",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/src/grading/grader.py#L88-L90"
+    },
+    {
+     "path": "src/grading/llm_judge.py",
+     "line": 30,
+     "endLine": 141,
+     "label": "evaluate_subjective_quality",
+     "kind": null,
+     "href": "https://github.com/saket0x07/agent-eval-harness/blob/bc528ae030b497e4b55446da4846e7f94d26b085/src/grading/llm_judge.py#L30-L141"
+    }
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "id": "adapter-crash",
+   "from": "runner",
+   "to": "crash_fallback",
+   "label": "exception"
+  },
+  {
+   "id": "crash-to-grade",
+   "from": "crash_fallback",
+   "to": "grader_det",
+   "label": "empty result"
+  },
+  {
+   "id": "dispatch-adapter",
+   "from": "runner",
+   "to": "adapter",
+   "label": "run(task)"
+  },
+  {
+   "id": "grade-to-db",
+   "from": "grader_det",
+   "to": "sqlite_db",
+   "label": "GradingResult"
+  },
+  {
+   "id": "invoke-sut",
+   "from": "adapter",
+   "to": "agent_sut",
+   "label": "HTTP / Python call"
+  },
+  {
+   "id": "judge-eval",
+   "from": "grader_det",
+   "to": "llm_judge",
+   "label": "if llm_judge*"
+  },
+  {
+   "id": "judge-to-db",
+   "from": "llm_judge",
+   "to": "sqlite_db",
+   "label": "JudgeScore"
+  },
+  {
+   "id": "load-yaml",
+   "from": "suite_files",
+   "to": "suite_loader",
+   "label": "YAML / JSON"
+  },
+  {
+   "id": "parsed-tasks",
+   "from": "suite_loader",
+   "to": "runner",
+   "label": "TaskSpec[]"
+  },
+  {
+   "id": "query-ui",
+   "from": "sqlite_db",
+   "to": "dashboards",
+   "label": "Metrics & spans"
+  },
+  {
+   "id": "result-to-grade",
+   "from": "adapter",
+   "to": "grader_det",
+   "label": "AgentResult"
+  },
+  {
+   "id": "save-traces",
+   "from": "adapter",
+   "to": "sqlite_db",
+   "label": "TraceEvent[]"
+  },
+  {
+   "id": "trigger-run",
+   "from": "cli_ui",
+   "to": "suite_loader",
+   "label": "start suite"
+  }
+ ],
+ "cards": [
+  {
+   "title": "Execution & Tracing Flow",
+   "items": [
+    "execute_suite loads TaskSpecs, saves tasks to SQLite, and selects an adapter from ADAPTER_REGISTRY",
+    "Each adapter wraps agent execution in TraceCollector + trace_span to capture spans, tokens, latency, and USD cost",
+    "main.py interactive builds a single TaskSpec on the fly and runs the same adapter, grader, and DB persistence path"
+   ]
+  },
+  {
+   "title": "Grading & Failure Auditing",
+   "items": [
+    "Deterministic checks verify required_keywords, min_sections markdown headings, and must_have_citations",
+    "Trajectory audit flags infinite_loop (>=3 identical consecutive tool calls), premature_termination, or missed_issue",
+    "LLM judge runs only when grading_strategy includes llm_judge* (OpenRouter -> Gemini -> offline mock fallback)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Bat, ball and stumps">
+  <g fill="none" stroke="#ecebe7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 92C30 86 30 80 36 74L66 44C72 38 78 38 84 44C90 50 90 56 84 62L54 92C48 98 42 98 36 92Z"/>
+    <path d="M78 50L92 36"/>
+    <path d="M84 30l6 6"/>
+    <path d="M12 62v34M22 62v34M32 62v34"/>
+    <path d="M10 58h24"/>
+  </g>
+  <circle cx="32" cy="26" r="7" fill="none" stroke="#f2c14e" stroke-width="2.4"/>
+  <path d="M29 22c2 2 4 3 6 3" fill="none" stroke="#f2c14e" stroke-width="1.6" stroke-linecap="round"/>
+  <g fill="none" stroke="#f2c14e" stroke-width="2.2" stroke-linecap="round">
+    <path d="M48 14q8 6 18 6"/><path d="M52 8q6 4 12 4"/>
+  </g>
+</svg>

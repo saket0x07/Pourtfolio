@@ -1,0 +1,63 @@
+{
+  "browser": {
+    "mode": "launch",
+    "executable_path": "/usr/bin/google-chrome"
+  },
+  "start_url": {
+    "url": "http://127.0.0.1:5173/"
+  },
+  "environment": {
+    "viewport": {
+      "width": 1440,
+      "height": 900,
+      "device_scale_factor": 1
+    },
+    "reduced_motion": "no-preference"
+  },
+  "actions": [
+    {
+      "step_id": "settle",
+      "action": "wait_for_timeout",
+      "duration_ms": 5000
+    },
+    {
+      "step_id": "open-menu",
+      "action": "click",
+      "locator": {
+        "kind": "css",
+        "selector": ".mgn-bar-btn"
+      },
+      "timeout_ms": 10000
+    },
+    {
+      "step_id": "wait-menu",
+      "action": "wait_for_timeout",
+      "duration_ms": 1000
+    },
+    {
+      "step_id": "go-hobbies",
+      "action": "click",
+      "locator": {
+        "kind": "css",
+        "selector": ".mgn-index li:nth-child(10) button"
+      },
+      "timeout_ms": 10000
+    },
+    {
+      "step_id": "wait-stacked",
+      "action": "wait_for_timeout",
+      "duration_ms": 2500
+    }
+  ],
+  "capture": {
+    "at_end": [
+      "dom",
+      "screenshot",
+      "url"
+    ],
+    "events": [
+      "console",
+      "page-errors"
+    ]
+  }
+}

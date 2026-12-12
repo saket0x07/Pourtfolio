@@ -1,0 +1,31 @@
+{
+  "browser": {
+    "mode": "launch",
+    "executable_path": "/usr/bin/google-chrome"
+  },
+  "start_url": { "url": "http://127.0.0.1:5173/" },
+  "environment": {
+    "viewport": { "width": 1440, "height": 900, "device_scale_factor": 1 },
+    "reduced_motion": "no-preference"
+  },
+  "actions": [
+    { "step_id": "settle", "action": "wait_for_timeout", "duration_ms": 4000 },
+    { "step_id": "open-menu", "action": "click", "locator": { "kind": "css", "selector": ".mgn-bar-btn" }, "timeout_ms": 10000 },
+    { "step_id": "wait-menu", "action": "wait_for_timeout", "duration_ms": 1200 },
+    { "step_id": "go-skills", "action": "click", "locator": { "kind": "css", "selector": ".mgn-index li:nth-child(5) button" }, "timeout_ms": 10000 },
+    { "step_id": "wait-skills", "action": "wait_for_timeout", "duration_ms": 2500 },
+    { "step_id": "open-menu2", "action": "click", "locator": { "kind": "css", "selector": ".mgn-bar-btn" }, "timeout_ms": 10000 },
+    { "step_id": "wait-menu2", "action": "wait_for_timeout", "duration_ms": 1000 },
+    { "step_id": "go-hello", "action": "click", "locator": { "kind": "css", "selector": ".mgn-index li:nth-child(2) button" }, "timeout_ms": 10000 },
+    { "step_id": "wait-hello", "action": "wait_for_timeout", "duration_ms": 2500 },
+    { "step_id": "open-menu3", "action": "click", "locator": { "kind": "css", "selector": ".mgn-bar-btn" }, "timeout_ms": 10000 },
+    { "step_id": "wait-menu3", "action": "wait_for_timeout", "duration_ms": 1000 },
+    { "step_id": "go-experience", "action": "click", "locator": { "kind": "css", "selector": ".mgn-index li:nth-child(4) button" }, "timeout_ms": 10000 },
+    { "step_id": "wait-experience", "action": "wait_for_timeout", "duration_ms": 2500 }
+  ],
+  "capture": {
+    "at_end": ["dom", "accessibility", "screenshot", "url"],
+    "after_each_step": ["screenshot"],
+    "events": ["network", "console", "page-errors"]
+  }
+}
