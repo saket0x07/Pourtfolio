@@ -30,7 +30,7 @@ def main() -> None:
 
     title_m = re.search(r"<title>(.*?)</title>", html, re.S)
     desc_m = re.search(r'<meta name="description" content="([^"]*)"', html)
-    title = title_m.group(1) if title_m else "Prabhal Machahary · Portfolio (recreation)"
+    title = title_m.group(1) if title_m else "Saket Gupta · Portfolio"
     description = desc_m.group(1) if desc_m else ""
 
     # --- body markup: the mgn-root subtree, up to the first <script> ---

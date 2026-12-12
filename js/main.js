@@ -1,6 +1,6 @@
-/* Recreation behaviour for prabhalmachahary.in
+/* Portfolio behaviour
  *
- * Rebuilt from REA runtime/static evidence of the origin (see ../README.md):
+ * Interactive behaviour for the static portfolio site:
  *  - split-letter heading reveals (.mgn-split / .mgn-title .mgn-ci)
  *  - SVG stroke draws (.mgn-mark, .mgn-uline morph, svg.mgn-ink), fun-fact redraw
  *  - animated counters (.mgn-count[data-value][data-decimals])

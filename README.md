@@ -1,20 +1,11 @@
-# prabhalmachahary.in — recreation
+# Saket Gupta — Portfolio
 
-Clone/rebuild of <https://www.prabhalmachahary.in/> ("Prabhal Machahary ·
-Applied AI Engineer"), recreated as a plain static site from REA
-runtime/static evidence of the live origin. Same sections, copy, fonts,
-palette, imagery and animations. Content edits for later phases go in
-`index.html` (generated — see Build) and `js/main.js`.
+Static portfolio site for Saket Gupta. Content edits go in
+`index.html` and `js/main.js`.
 
-## Question
+## Overview
 
-Recreate the live site as-is — every detail: layout, animation, fonts,
-colour palette — so details can later be updated as needed.
-
-## Target
-
-- URL: https://www.prabhalmachahary.in/ (Next.js/Turbopack prerender on Vercel)
-- Captured 2026-12-07. One page, 11 sheets in order: cover, hello, education,
+- One page, 11 sheets in order: cover, hello, education,
   experience, skills, clinical simplifier (night), hybrid RAG (paper, flipped),
   repurpose agent (night), fun facts (night), hobbies (night), thank you (paper).
 
