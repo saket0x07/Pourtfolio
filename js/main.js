@@ -35,9 +35,13 @@
     var chars = el.querySelectorAll('.mgn-ci');
     if (!chars.length) return;
     onceInView(el, function () {
-      chars.forEach(function (c, i) {
-        c.style.transitionDelay = (i * 26) + 'ms';
-        c.classList.add('is-in');
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () {
+          chars.forEach(function (c, i) {
+            c.style.transitionDelay = (i * 26) + 'ms';
+            c.classList.add('is-in');
+          });
+        });
       });
     }, { threshold: 0.25, rootMargin: '0px 0px -8% 0px' });
   });
