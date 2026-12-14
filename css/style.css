@@ -425,15 +425,19 @@
 /* --- recreation enhancements (js/main.js): initial states for JS-driven reveals.
        Applied only when JS runs (.js on <html>) so the no-JS page shows final state. --- */
 .js .mgn-split .mgn-ci,
-.js .mgn-title .mgn-ci {
+.js .mgn-title .mgn-ci,
+.js .mgn-title .mgn-li {
+  display: inline-block;
   transform: translateY(115%) rotate(3deg);
   transition: transform .8s cubic-bezier(.19,.72,.22,1);
 }
 .js .mgn-split .mgn-ci.is-in,
-.js .mgn-title .mgn-ci.is-in { transform: none; }
+.js .mgn-title .mgn-ci.is-in,
+.js .mgn-title .mgn-li.is-in { transform: none; }
 @media (prefers-reduced-motion: reduce) {
   .js .mgn-split .mgn-ci,
-  .js .mgn-title .mgn-ci { transform: none !important; transition: none; }
+  .js .mgn-title .mgn-ci,
+  .js .mgn-title .mgn-li { transform: none !important; transition: none; }
 }
 /* content-update additions: QR dial + text-mark tool tiles */
 #qrbox { width: 100%; aspect-ratio: 1; display: grid; place-items: center; }

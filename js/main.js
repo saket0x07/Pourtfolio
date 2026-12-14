@@ -32,7 +32,7 @@
 
   /* ---------- split-letter reveals ---------- */
   document.querySelectorAll('.mgn-split, .mgn-title').forEach(function (el) {
-    var chars = el.querySelectorAll('.mgn-ci');
+    var chars = el.querySelectorAll('.mgn-ci, .mgn-li');
     if (!chars.length) return;
     onceInView(el, function () {
       requestAnimationFrame(function () {
