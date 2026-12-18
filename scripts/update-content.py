@@ -11,6 +11,7 @@ filled with clearly-marked placeholders for Saket to replace later:
   project/code/demo links      -> real repo/demo URLs (currently GitHub profile)
 """
 import html as H
+import json
 import re
 import struct
 from pathlib import Path
@@ -973,6 +974,30 @@ def main():
                lambda m: sketch_html, 'hobby-sketch', flags=re.S)
     seg['hobbies'] = s
 
+    # ---------------- blog (Medium, generated from evidence/blog.json) ----------------
+    blog_data = json.loads((ROOT / 'evidence/blog.json').read_text(encoding='utf-8'))
+    def _split_word(w):
+        return '<span class="mgn-w" aria-hidden="true">' + ''.join(f'<span class="mgn-c"><span class="mgn-ci">{esc(ch)}</span></span>' for ch in w) + '</span>'
+    blog_title = '<span class="mgn-split" aria-label="Blog" role="text">' + _split_word('Blog') + '</span>'
+    cards_html = ''
+    for post in blog_data['posts']:
+        img_html = (f'<div class="mgn-blog-media"><img src="{esc(post["image"])}" alt="" loading="lazy" decoding="async" draggable="false"/></div>' if post.get('image') else '')
+        cards_html += (f'<a class="mgn-blog-card" href="{esc(post["link"])}" target="_blank" rel="noreferrer">'
+                       f'{img_html}<div class="mgn-blog-body"><div class="mgn-blog-meta">{esc(post["date"])} · {esc(post["read"])}</div>'
+                       f'<h3>{esc(post["title"])}</h3><p>{esc(post["excerpt"])}</p>'
+                       f'<span class="mgn-blog-go mgn-hand">read on Medium <svg viewBox="0 0 34 16" aria-hidden="true"><path d="M2 8h28M24 2l7 6-7 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>'
+                       f'</div></a>')
+    blog_sheet = ('<section class="mgn-sheet mgn-blogsheet" data-tone="paper" data-sheet="blog" data-sec="" data-label="blog">'
+                  '<div class="mgn-grain" aria-hidden="true"></div><div class="mgn-blog">'
+                  '<div class="mgn-blog-head"><div class="mgn-hd"><h2 class="mgn-display mgn-h2">' + blog_title + '</h2>'
+                  '<svg class="mgn-uline" viewBox="0 0 300 26" aria-hidden="true"><path class="mgn-morph mgn-draw" pathLength="1" d="M4 15C80 12 160 12 296 13" data-from="M4 15C80 12 160 12 296 13" data-to="M4 15C80 12 160 12 296 13"></path></svg></div>'
+                  '<div class="mgn-blog-note mgn-hand" data-ink="true"><span class="mgn-write">Notes from building and breaking AI systems</span></div></div>'
+                  '<div class="mgn-blog-grid">' + cards_html + '</div>'
+                  '<div class="mgn-blog-foot"><a class="mgn-blog-all mgn-hand" href="https://medium.com/@saket0x07" target="_blank" rel="noreferrer">all posts on Medium <svg viewBox="0 0 34 16" aria-hidden="true"><path d="M2 8h28M24 2l7 6-7 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>'
+                  '</div></section>')
+    # insert sheet right before the thanks sheet (thanks is a segment later in the doc)
+    s = seg['thanks']
+    seg['thanks'] = blog_sheet + s
     # ---------------- thanks ----------------
     s = seg['thanks']
     s = sub(s, 'src="assets/prabhal-selfie.jpg"', 'src="assets/Saket%20selfie.png"', 'thanks-avatar')
@@ -1015,6 +1040,14 @@ def main():
     for name in order:
         ordered.append(segmap[name])
     doc_new = prefix + ''.join(ordered)
+    # menu: add Blog as item 11 (Thank you becomes 12) — clone the Thank you li
+    _lis = list(re.finditer(r'<li><button[^>]*><small>(\d+)</small>.*?</button></li>', doc_new, re.S))
+    if len(_lis) >= 11:
+        _last = _lis[-1]
+        _blog_li = re.sub(r'<small>\d+</small>', '<small>11</small>', _last.group(0))
+        _blog_li = re.sub(r'<span class="mgn-mk">.*?</span>', '<span class="mgn-mk">Blog<svg class="mgn-mark" aria-hidden="true" viewBox="0 0 2 12" style="left:-1px;top:-6px;width:2px;height:12px"><path class="mgn-draw" pathLength="1" d="M2 9C1 5 1 3 1 3Q1 9 0 11"></path></svg></span>', _blog_li, flags=re.S)
+        _new_last = re.sub(r'<small>\d+</small>', '<small>12</small>', _last.group(0), count=1)
+        doc_new = doc_new[:_last.start()] + _blog_li + _new_last + doc_new[_last.end():]
     # dash cleanup (user request): no em-dashes in built copy. Applied to
     # everything except <script> contents (embedded flow JSON keeps its
     # separators for parsing); numeric/date en-dashes are kept.

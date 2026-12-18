@@ -1,0 +1,33 @@
+{
+  "handle": "@saket0x07",
+  "profile": "https://medium.com/@saket0x07",
+  "posts": [
+    {
+      "title": "Why Your Microservices Need a Post Office",
+      "link": "https://medium.com/@saket0x07/why-your-microservices-need-a-post-office-4a2524cc7dcc",
+      "date": "Sep 21, 2026",
+      "iso": "2026-09-21",
+      "read": "18 min read",
+      "excerpt": "A complete walkthrough of RabbitMQ the problem it solves, how a message travels from producer to consumer, the exchange types and reliability tools you actually reach for…",
+      "image": "https://cdn-images-1.medium.com/max/1024/1*XPCW7GJU3lZJlPUdR176Qw.png"
+    },
+    {
+      "title": "The Evolution of Large Language Models: From LSTMs to ChatGPT",
+      "link": "https://medium.com/@saket0x07/the-evolution-of-large-language-models-from-lstms-to-chatgpt-f75a3d9f1137",
+      "date": "Jun 15, 2026",
+      "iso": "2026-06-15",
+      "read": "8 min read",
+      "excerpt": "From compressing sentences into a single vector to models that understand the entire internet — here’s how we got to ChatGPT. The story of Large Language Models is really…",
+      "image": "https://cdn-images-1.medium.com/max/1024/1*O8S_a8OHQn_IsviQJ3s42w.png"
+    },
+    {
+      "title": "I Spent a Week Inside RNNs — Here’s Everything That Finally Clicked",
+      "link": "https://medium.com/@saket0x07/i-spent-a-week-inside-rnns-heres-everything-that-finally-clicked-16dcabb13783",
+      "date": "Jun 14, 2026",
+      "iso": "2026-06-14",
+      "read": "14 min read",
+      "excerpt": "A beginner-friendly deep dive into Recurrent Neural Networks, why they exist, how they think, and why they eventually got replaced written for anyone who’s ever stared at…",
+      "image": "https://cdn-images-1.medium.com/max/580/1*0Gvxabl3w3IZfvVovyVL6A.png"
+    }
+  ]
+}

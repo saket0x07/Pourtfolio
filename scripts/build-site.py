@@ -360,6 +360,31 @@ html.mgn-flow-lock{overflow:hidden}
 .mgn-moment-dots button{width:2cqw;height:2cqw;border-radius:99px;background:rgba(255,255,255,.45);padding:0;transition:width .3s,background .3s}
 .mgn-moment-dots button[data-on=true]{width:6cqw;background:#fff}
 @media (prefers-reduced-motion:reduce){.mgn-moment{transition:none}}
+/* blog sheet (Medium posts): paper cards linking out to Medium */
+.mgn-blog{max-width:1400px;margin:0 auto;width:100%}
+.mgn-blog-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.mgn-blog-note{font-size:clamp(19px,1.9cqi,27px);max-width:14em;line-height:1.15;margin-bottom:.6em}
+.mgn-blog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4cqi,34px);margin-top:clamp(22px,3cqi,44px)}
+.mgn-blog-card{display:flex;flex-direction:column;background:#fbf8f1;border:1px solid color-mix(in oklab,var(--mgn-ink) 16%,var(--mgn-paper));border-radius:14px;overflow:hidden;color:var(--mgn-ink);text-decoration:none;transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s}
+.mgn-blog-card:hover,.mgn-blog-card:focus-visible{transform:translateY(-5px);box-shadow:0 22px 44px -26px rgba(20,20,30,.45)}
+.mgn-blog-media{aspect-ratio:16/8.5;overflow:hidden;background:color-mix(in oklab,var(--mgn-ink) 8%,var(--mgn-paper))}
+.mgn-blog-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.mgn-blog-card:hover .mgn-blog-media img{transform:scale(1.05)}
+.mgn-blog-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.mgn-blog-meta{font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.mgn-blog-body h3{margin:0;font-family:var(--mgn-display);font-size:clamp(19px,1.8cqi,25px);line-height:1.12;font-weight:400}
+.mgn-blog-body p{margin:0;font-size:13px;line-height:1.55;color:var(--muted);flex:1}
+.mgn-blog-go{display:inline-flex;align-items:center;gap:8px;font-size:clamp(17px,1.6cqi,22px);color:var(--mgn-pen)}
+.mgn-blog-go svg{width:30px;height:14px;transition:transform .3s}
+.mgn-blog-card:hover .mgn-blog-go svg{transform:translateX(5px)}
+.mgn-blog-foot{display:flex;justify-content:flex-end;margin-top:clamp(20px,3cqi,36px)}
+.mgn-blog-all{display:inline-flex;align-items:center;gap:8px;font-size:clamp(19px,1.9cqi,26px);color:var(--mgn-pen);text-decoration:none}
+.mgn-blog-all svg{width:32px;height:15px;transition:transform .3s}
+.mgn-blog-all:hover svg{transform:translateX(5px)}
+@container (max-width:860px){
+  .mgn-blog-grid{grid-template-columns:minmax(0,1fr)}
+/* blog sheet (Medium posts): paper cards linking out to Medium */
+
 
 /* Echo Reach RHS: command-centre dashboard (self-contained, no external assets) */
 @container (min-width:861px){

@@ -217,7 +217,10 @@ To refresh from a newer workflow page, re-run the extractor, then rebuild
   prev/next/download/share over the video — playing the user's local
   videos `audio/track1–6.mp4`, track 4 pending;
   note the Python preview server needs Range support for seeking, which
-  the range-capable `range-server` on :5173 provides; the former Building
+  the range-capable `range-server` on :5173 provides; a Blog sheet
+  (menu 11, between Hobbies and Thank You) lists all Medium posts from
+  `@saket0x07` as cards generated from `evidence/blog.json` by
+  `scripts/fetch-medium.py` (re-run to refresh; the former Building
   card is now Sketching, a 9-photo slideshow curated from the user's 19
   sketches in `assets/hobbies/Sketch/` with perceptual-hash duplicates and
   blurry/faint shots removed; Editing likewise with user-supplied
